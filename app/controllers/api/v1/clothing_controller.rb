@@ -1,4 +1,4 @@
-class Api::V1::ClothingController < ApplicationController
+class Api::V1::ClothingController < Api::BaseController
     def index
       @clothes = Clothing.all
       render json: @clothes

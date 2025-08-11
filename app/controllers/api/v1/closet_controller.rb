@@ -1,4 +1,4 @@
-class Api::V1::ClosetController < ApplicationController
+class Api::V1::ClosetController < Api::BaseController
     def index
       render json: {
         count: Clothing.count,

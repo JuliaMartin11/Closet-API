@@ -1,5 +1,5 @@
 class Clothing < ApplicationRecord
-    enum category: {
+    enum :category, {
       casual: 0,
       business_casual: 1,
       formal: 2,
@@ -9,7 +9,7 @@ class Clothing < ApplicationRecord
       active_leisure: 6
     }
   
-    enum clothing_type: {
+    enum :clothing_type, {
       top: 0,
       bottom: 1,
       dress: 2,
@@ -19,5 +19,4 @@ class Clothing < ApplicationRecord
     validates :name, presence: true
     validates :category, presence: true
     validates :clothing_type, presence: true
-end
 end
